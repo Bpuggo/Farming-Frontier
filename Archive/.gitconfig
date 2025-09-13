@@ -1,0 +1,5 @@
+[user]
+	name = Bernard Britz
+	email = bernardtbritz@gmail.com
+[credential]
+	helper = cache
